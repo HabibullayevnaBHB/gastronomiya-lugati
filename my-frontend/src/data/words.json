@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "word": "a: $ (ash)",
+    "category": "Quyuq va suyuq taomlar",
+    "section": "Taomlar",
+    "dictionary": "Mahmud Koshg'ariy",
+    "status": "tarqiy",
+    "image": ""
+  },
+  {
+    "id": 2,
+    "word": "A:Lma",
+    "category": "Mevalar",
+    "section": "Mevalar",
+    "dictionary": "Attuhfatuz zakiyati fillug'atit turkiya",
+    "status": "tarqiy",
+    "image": ""
+  },
+  {
+    "id": 3,
+    "word": "A'tof",
+    "category": "Sabzavotlar",
+    "section": "Sabzavotlar",
+    "dictionary": "Alisher Navoiy izohli lug'ati",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 4,
+    "word": "Achi",
+    "category": "Sut va sut mahsulotlari",
+    "section": "Sut va sut mahsulotlari",
+    "dictionary": "Tarjumon",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 5,
+    "word": "Achi erenke",
+    "category": "Poliz ekinlari",
+    "section": "Poliz ekinlari",
+    "dictionary": "Tarjumon",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 6,
+    "word": "Achiq/achig'/achchig'",
+    "category": "Degustatsion birliklar",
+    "section": "Degustatsion birliklar",
+    "dictionary": "Alisher Navoiy izohli lug'ati",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 7,
+    "word": "Adas",
+    "category": "Ziravorlar va ko'katlar",
+    "section": "Ziravorlar va ko'katlar",
+    "dictionary": "Alisher Navoiy izohli lug'ati",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 8,
+    "word": "Ajriq",
+    "category": "Ko‘katlar",
+    "section": "Ziravorlar va ko'katlar",
+    "dictionary": "Devonu lug‘otit turk",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 9,
+    "word": "Ag’na",
+    "category": "Ichimliklar",
+    "section": "Ichimliklar",
+    "dictionary": "Tarjumon",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 10,
+    "word": "Arpa",
+    "category": "Don mahsulotlari",
+    "section": "Don va don mahsulotlari",
+    "dictionary": "Mahmud Koshg'ariy",
+    "status": "zamonaviy",
+    "image": ""
+  },
+  {
+    "id": 11,
+    "word": "Aghzi tatliq",
+    "category": "Ta'riflar",
+    "section": "Degustatsion birliklar",
+    "dictionary": "Attuhfa",
+    "status": "tarqiy",
+    "image": ""
+  },
+  {
+    "id": 12,
+    "word": "Alcha",
+    "category": "Mevalar",
+    "section": "Mevalar",
+    "dictionary": "Alisher Navoiy izohli lug'ati",
+    "status": "zamonaviy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 13,
+    "word": "Azuq",
+    "category": "Umumiy ovqat",
+    "section": "Taomlar",
+    "dictionary": "Devonu lug‘otit turk",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 14,
+    "word": "Asal",
+    "category": "Shirinliklar",
+    "section": "Shirinliklar",
+    "dictionary": "Alisher Navoiy izohli lug'ati",
+    "status": "zamonaviy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 15,
+    "word": "Ayran",
+    "category": "Ichimliklar",
+    "section": "Ichimliklar",
+    "dictionary": "Tarjumon",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  },
+  {
+    "id": 16,
+    "word": "Ashiq",
+    "category": "Ovqatlanish uslubi",
+    "section": "Degustatsion birliklar",
+    "dictionary": "Attuhfa",
+    "status": "tarqiy",
+    "image": ""
+  },
+  {
+    "id": 17,
+    "word": "Alaf",
+    "category": "O‘simliklar",
+    "section": "Ziravorlar va ko‘katlar",
+    "dictionary": "Mahmud Koshg'ariy",
+    "status": "tarqiy",
+    "image": "Rasm mavjud"
+  }
+
+]
